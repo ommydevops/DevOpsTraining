@@ -1,0 +1,1 @@
+This is a change in file I'm doing for git commit --amend
